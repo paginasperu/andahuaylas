@@ -1,1 +1,5 @@
-id,negocio_id,titulo,descripcion,condiciones,vigencia_hasta,precio_regular,precio_rebajado,categoria,tipo,banner
+id,negocio_id,titulo,descripcion,condiciones,vigencia_hasta,precio_regular,precio_rebajado,categoria,tipo,banner,ejemplo
+1,,Vela aromática y florero de cerámica,Dale un toque cálido a tu sala con una vela en vaso de vidrio y un florero de tonos naturales.,Incluye una vela y un florero. Las flores se venden por separado.,,79,59,Hogar,Descuento,data/img/promo-decoracion.webp,1
+2,,Juego de bloques de madera,Armen torres en familia y prueben quién puede retirar más piezas sin que la torre se caiga.,Incluye un juego de bloques. Los demás juguetes se venden por separado.,,49,35,Juegos,Descuento,data/img/promo-juegos.webp,1
+3,,Pack de cuadernos y lápices de colores,Organiza tus apuntes y dale color a tus dibujos con un kit para el regreso a clases.,Incluye dos cuadernos y una caja de doce lápices de colores.,,55,39,Papelería,Descuento,data/img/promo-papeleria.webp,1
+4,,Mochila para clases y trabajo,Separa tus útiles de los objetos pequeños con un compartimento amplio y un bolsillo frontal con cierre.,El precio corresponde a una mochila. No incluye accesorios.,,115,89,Accesorios,Descuento,data/img/promo-mochila.webp,1
