@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andahuaylas.oficial.pe/sitemap.xml
